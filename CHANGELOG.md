@@ -5,6 +5,20 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.3.13] - 2026-12-05
+
+### Fixed
+
+The v1.3.12 tag produced no installers: a lockfile update moved the Tauri Rust crates to a newer minor than the npm packages, so the release build failed. This version restores the Tauri versions of the last published release and keeps the security updates.
+
+### Changed
+
+Dependency and CI updates merged since v1.3.12, each with green checks:
+
+- fix(deps): Tauri-Versionen zwischen Rust und npm wieder angleichen (#136)
+
+---
+
 ## [1.3.12] - 2026-12-05
 
 ### Changed
