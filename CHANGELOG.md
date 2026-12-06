@@ -5,6 +5,21 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [1.3.14] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.3.13, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#138)
+- chore(ci): bump the actions group across 1 directory with 6 updates (#142)
+- chore(deps): bump the npm group across 1 directory with 10 updates (#131)
+- chore(deps): bump the cargo group with 6 updates (#139)
+- chore(deps): bump notify from 8.2.0 to 9.0.0 (#140)
+- chore(deps): bollard 0.21 auf 0.22 anheben (#143)
+
+---
+
 ## [1.3.13] - 2026-12-05
 
 ### Fixed
