@@ -16,7 +16,7 @@ tracing       = { workspace = true }
 async-trait   = { workspace = true }
 futures-util  = { workspace = true }
 
-notify                = "8"
+notify                = "9"
 bollard               = "0.21"
 sqlx = { workspace = true }
 regex           = "1"
